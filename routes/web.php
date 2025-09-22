@@ -14,3 +14,7 @@ Route::get('/gestor-curricular', [GestorCurricularController::class, 'index'])->
 Route::get('/disenos', [DisenoController::class, 'index'])->name('disenos.index');
 Route::get('/competencias', [CompetenciaController::class, 'index'])->name('competencias.index');
 Route::get('/raps', [RapController::class, 'index'])->name('raps.index');
+
+// Import routes for competencias
+Route::post('/gestor-curricular/import-competencias', [GestorCurricularController::class, 'importCompetencias'])->name('import.competencias');
+Route::post('/gestor-curricular/truncate-competencias', [GestorCurricularController::class, 'truncateCompetencias'])->name('truncate.competencias');
